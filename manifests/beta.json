@@ -1,16 +1,16 @@
 {
   "schemaVersion": 1,
-  "publishedAt": "2026-12-09T09:00:47.153641Z",
+  "publishedAt": "2026-12-09T15:06:25.323392Z",
   "channels": {
     "beta": {
-      "version": "1.4.2",
-      "versionCode": 10402,
+      "version": "1.4.3",
+      "versionCode": 10403,
       "forceUpdate": false,
-      "apkUrl": "https://github.com/renomerx/omiipulse-releases/releases/download/v1.4.2-beta-test/omiipulse-1.4.2-10402.apk",
-      "sha256": "b99b55ebfaa245319d1070feb88dfb224d4a6090b3d3912aa2bbcf2ec721e105",
-      "sizeBytes": 120437587,
-      "releaseNotes": "OmiiPulse 1.4.2 (build 10402)",
-      "publishedAt": "2026-12-09T09:00:47.153641Z"
+      "apkUrl": "https://github.com/renomerx/omiipulse-releases/releases/download/v1.4.3-beta-test/omiipulse-1.4.3-10403.apk",
+      "sha256": "85ddab5a414266ec400a5106c274902bf81c06cacfe1fb8e6958d6735d0ed1f0",
+      "sizeBytes": 120437659,
+      "releaseNotes": "OmiiPulse 1.4.3 (build 10403)",
+      "publishedAt": "2026-12-09T15:06:25.323392Z"
     }
   }
 }
